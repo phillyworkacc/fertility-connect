@@ -78,7 +78,8 @@ export default function Home() {
 						<div className="left-side">
 							<div className="hero-image">
 								<img src="./assets/hero-image.jpg" alt="hero image" />
-								<div className="text-c-l bold-800">'Dayo Odukoya FCA</div>
+								<div className="text-c-l bold-800">'Dayo Odukoya, FCA</div>
+								<div className="text-c-l bold-800">Certified Fertility/Grief Counselor</div>
 							</div>
 						</div>
 						<div className="right-side">
