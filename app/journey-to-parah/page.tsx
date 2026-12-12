@@ -46,7 +46,6 @@ export default function JourneyToParahEBook() {
    // PROMO FOR SEPTEMBER FOR USERS TO ACCESS EBOOK FOR FREE
    const [promoAccepted, setPromoAccepted] = useState(false);
    async function promoGetEbook () {
-      return;
       try {
          let sentEmail = await sendJourneyToParahEbookEmailPromo();
          if (typeof sentEmail == "string") {
@@ -135,9 +134,9 @@ export default function JourneyToParahEBook() {
                         <div className="details">
                            <BackToHome url='/'>Back to Home</BackToHome>
                            <div className="text-c-xl bold-600 name">Journey To Parah</div>
-                           {/* <div className="text-c-l bold-700 price">FREE PROMO</div>
-                           <div className="text-c-s bold-500 price">Promo lasts for the next 30 days, get it while it lasts.</div><br /> */}
-                           <div className="text-c-l bold-700 price">$5.00</div><br />
+                           <div className="text-c-l bold-700 price">FREE CHRISTMAS PROMO</div>
+                           {/* <div className="text-c-s bold-500 price">Promo lasts for the next 30 days, get it while it lasts.</div><br />
+                           <div className="text-c-l bold-700 price">$5.00</div><br /> */}
                            <div className="text-c-s bold-500 price">
                               Buy on Amazon Kindle{": "}
                               <Link 
@@ -150,8 +149,8 @@ export default function JourneyToParahEBook() {
 
                            {(error.status) ? <div className='error text-c-sm bold-600'>{error.text}</div> : <></>}
                            {(session?.user?.email) ? <>
-                              {/* <button>Get eBook</button> */}
-                              <button onClick={buyButton}>Buy Now</button>
+                              <button onClick={promoGetEbook}>Get eBook</button>
+                              {/* <button onClick={buyButton}>Buy Now</button> */}
                            </>: <>
                               <button onClick={() => router.push("/signup")}>Sign Up to Buy eBook</button>
                            </>}
